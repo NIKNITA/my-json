@@ -1,0 +1,10 @@
+{
+  "name": "My Data",
+  "version": 1,
+  "items": [
+    {
+      "id": 1,
+      "title": "Мой первый JSON"
+    }
+  ]
+}
